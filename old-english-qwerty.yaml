@@ -1,0 +1,52 @@
+# Old English ("Englisc", Anglo-Saxon) layout for FUTO Keyboard.
+#
+# QWERTY is preserved key-for-key. The three letters Old English adds to the
+# Latin alphabet - æ, ð, þ - sit at the row ends, the slot Nordic layouts use
+# for their extra letters (compare the built-in Icelandic layout), so nothing
+# familiar needs to be relearned:
+#
+#   q w e r t y u i o p ð
+#   a s d f g h j k l æ
+#   z x c v b n m   þ
+#
+# Long-presses: macrons on the vowels (ā ē ī ō ū ȳ, ǣ on æ) for edited
+# editions and learners, plus the dotted/unusual forms ċ ġ ƿ found in
+# reference works (e.g. Bosworth-Toller, Mitchell-Robinson).
+name: Englisc
+languages: ang
+description: >-
+  Old English (Anglo-Saxon). QWERTY with the letters æ ð þ on the row ends.
+  Long-press the vowels for macrons; c, g and w for ċ ġ ƿ.
+rows:
+  - letters:
+    - q
+    - [w, ƿ]
+    - [e, ē]
+    - r
+    - t
+    - [y, ȳ]
+    - [u, ū]
+    - [i, ī]
+    - [o, ō]
+    - p
+    - ð
+  - letters:
+    - [a, ā]
+    - s
+    - d
+    - f
+    - [g, ġ]
+    - h
+    - j
+    - k
+    - l
+    - [æ, ǣ]
+  - letters:
+    - z
+    - x
+    - [c, ċ]
+    - v
+    - b
+    - n
+    - m
+    - þ

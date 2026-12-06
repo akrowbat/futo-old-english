@@ -1,0 +1,14 @@
+# development checkouts and build outputs (untracked)
+app-research/
+reference/
+build/
+
+# raw corpus texts (fetch per stats/sources.md; see licensing note)
+stats/corpus/
+
+# python
+__pycache__/
+*.pyc
+
+# stale root build outputs
+/ang.dict

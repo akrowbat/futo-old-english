@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="276" viewBox="0 0 784 276" font-family="sans-serif">
+<rect width="100%" height="100%" rx="14" fill="#202124"/>
+<text x="392" y="22" fill="#e8eaed" font-size="13" text-anchor="middle">Englisc &#183; Old English (QWERTY-based) &#183; FUTO Keyboard</text>
+<rect x="10.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="42.0" y="67.0" fill="#e8eaed" font-size="20" text-anchor="middle">q</text>
+<rect x="80.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="112.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">w</text>
+<text x="138.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ƿ</text>
+<rect x="150.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="182.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">e</text>
+<text x="208.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ē</text>
+<rect x="220.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="252.0" y="67.0" fill="#e8eaed" font-size="20" text-anchor="middle">r</text>
+<rect x="290.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="322.0" y="67.0" fill="#e8eaed" font-size="20" text-anchor="middle">t</text>
+<rect x="360.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="392.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">y</text>
+<text x="418.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ȳ</text>
+<rect x="430.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="462.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">u</text>
+<text x="488.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ū</text>
+<rect x="500.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="532.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">i</text>
+<text x="558.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ī</text>
+<rect x="570.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="602.0" y="61.0" fill="#e8eaed" font-size="20" text-anchor="middle">o</text>
+<text x="628.0" y="84.0" fill="#9aa0a6" font-size="11" text-anchor="end">ō</text>
+<rect x="640.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="672.0" y="67.0" fill="#e8eaed" font-size="20" text-anchor="middle">p</text>
+<rect x="710.0" y="34" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="742.0" y="67.0" fill="#e8eaed" font-size="20" text-anchor="middle">ð</text>
+<rect x="45.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="77.0" y="123.0" fill="#e8eaed" font-size="20" text-anchor="middle">a</text>
+<text x="103.0" y="146.0" fill="#9aa0a6" font-size="11" text-anchor="end">ā</text>
+<rect x="115.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="147.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">s</text>
+<rect x="185.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="217.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">d</text>
+<rect x="255.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="287.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">f</text>
+<rect x="325.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="357.0" y="123.0" fill="#e8eaed" font-size="20" text-anchor="middle">g</text>
+<text x="383.0" y="146.0" fill="#9aa0a6" font-size="11" text-anchor="end">ġ</text>
+<rect x="395.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="427.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">h</text>
+<rect x="465.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="497.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">j</text>
+<rect x="535.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="567.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">k</text>
+<rect x="605.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="637.0" y="129.0" fill="#e8eaed" font-size="20" text-anchor="middle">l</text>
+<rect x="675.0" y="96" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="707.0" y="123.0" fill="#e8eaed" font-size="20" text-anchor="middle">æ</text>
+<text x="733.0" y="146.0" fill="#9aa0a6" font-size="11" text-anchor="end">ǣ</text>
+<rect x="115.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="147.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">z</text>
+<rect x="185.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="217.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">x</text>
+<rect x="255.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="287.0" y="185.0" fill="#e8eaed" font-size="20" text-anchor="middle">c</text>
+<text x="313.0" y="208.0" fill="#9aa0a6" font-size="11" text-anchor="end">ċ</text>
+<rect x="325.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="357.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">v</text>
+<rect x="395.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="427.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">b</text>
+<rect x="465.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="497.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">n</text>
+<rect x="535.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="567.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">m</text>
+<rect x="605.0" y="158" width="64" height="56" rx="8" fill="#3c4043"/>
+<text x="637.0" y="191.0" fill="#e8eaed" font-size="20" text-anchor="middle">þ</text>
+<rect x="220.0" y="220" width="64" height="46" rx="8" fill="#2f3033"/>
+<text x="252.0" y="248.0" fill="#e8eaed" font-size="11" text-anchor="middle">sym</text>
+<rect x="290.0" y="220" width="64" height="46" rx="8" fill="#2f3033"/>
+<text x="322.0" y="248.0" fill="#e8eaed" font-size="20" text-anchor="middle">,</text>
+<rect x="360.0" y="220" width="64" height="46" rx="8" fill="#2f3033"/>
+<text x="392.0" y="248.0" fill="#e8eaed" font-size="11" text-anchor="middle">space</text>
+<rect x="430.0" y="220" width="64" height="46" rx="8" fill="#2f3033"/>
+<text x="462.0" y="248.0" fill="#e8eaed" font-size="20" text-anchor="middle">.</text>
+<rect x="500.0" y="220" width="64" height="46" rx="8" fill="#2f3033"/>
+<text x="532.0" y="248.0" fill="#e8eaed" font-size="20" text-anchor="middle">&#9166;</text>
+<text x="10" y="272" fill="#9aa0a6" font-size="10">long-press vowels for macrons &#183; c &#267; g &#289; w &#447;</text>
+</svg>
